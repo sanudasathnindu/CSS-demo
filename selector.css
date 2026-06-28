@@ -1,0 +1,36 @@
+/* Element selector */
+
+p{
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: blue;
+}
+
+/* class selector (second priority) */
+
+.intro{
+
+    font-style: italic;
+    color: blueviolet;
+}
+
+/* ID selector (first priority) */
+
+#foot{
+    font-weight: 500;
+    color: green;
+}
+
+/* Group Selector */
+
+h1,ul,footer{
+    margin-bottom: 20px;
+    background-color: aquamarine;
+    padding: 10px;
+}
+
+/* Context Selector */
+
+.content ul li{
+    list-style-type: square;
+}

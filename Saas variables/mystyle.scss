@@ -1,0 +1,42 @@
+// $myFont: Helvetica, sans-serif;
+// $myColor: red;
+// $myFontSize: 18px;
+// $myWidth: 680px;
+
+// body {
+//   font-family: $myFont;
+//   font-size: $myFontSize;
+//   color: $myColor;
+// }
+
+// #container {
+//   width: $myWidth;
+// }
+
+
+// <!--Sass Variable Scope-->
+
+// $myColor: red;
+
+// h1 {
+//   $myColor: green;
+//   color: $myColor;
+// }
+
+// p {
+//   color: $myColor;
+// }
+
+
+// Sass global
+
+$myColor: red;
+
+h1 {
+  $myColor: green !global;
+  color: $myColor;
+}
+
+p {
+  color: $myColor;
+}

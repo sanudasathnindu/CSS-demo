@@ -1,0 +1,18 @@
+.mybutton-1 {
+  border: none;
+  padding: 15px 30px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mybutton-2  {
+  @extend .button-basic;
+  background-color: red;
+}
+
+.mybutton-3{
+  @extend .button-basic;
+  background-color: green;
+  color: white;
+}

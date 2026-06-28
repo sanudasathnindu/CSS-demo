@@ -1,0 +1,11 @@
+@mixin mystyle{
+  color: red;
+  font-size: 25px;
+  font-weight: bold;
+  border: 1px solid blue;
+}
+.web{
+
+    @include mystyle;
+  background-color: green;
+}

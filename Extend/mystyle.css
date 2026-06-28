@@ -1,0 +1,16 @@
+.mybutton-1, .mybutton-2, .mybutton-3 {
+  border: none;
+  padding: 15px 30px;
+  text-align: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mybutton-2 {
+  background-color: red;
+}
+
+.mybutton-3 {
+  background-color: green;
+  color: white;
+}
